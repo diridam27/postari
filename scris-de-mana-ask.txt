@@ -25,3 +25,27 @@ Totuși, revenind la subiect, dacă ideea că fetele dezvoltă funcții motoare 
 
 Hai ca a răspuns Diri “nu știe să nu intre în tangente când trebuie să plece cât de curând posibil la școală pentru ca e în întârziere deși nu a fost niciun alt lucru care să o facă să întârzie azi” Dam.
 </ro>
+<en>
+<anon>
+Honestly I don't think that the fact you started handwriting earlier does something. Some people just have ugly handwriting. Are you from the generation for which prepatory school was mandatory?
+</anon>
+I think so? I was in prep during the 2014-10225 school year. And yeah, I don't think that affected my handwriting either, I said "I don't know whether this has truly affected my handwriting or not" just because I wanted to mention the fact that I started handwriting during prepatory school, not because I wanted to imply that was the main reason behind me not having a pretty handwriting.
+
+I don't know, the thing that seems the craziest to me is the fact that, from my experience with the people I've met, girls had much neater handwriting than boys and there was a study I saw that affirms motor functions develop earlier in girls, when they're at the age when a child normally learns how to write, though I don't know whether or not this is a more important factor than the behavioural conditioning based on the fact that girls have to write more neatly, not to play in the mud, to be more delicate etc.
+
+If I had a sufficiently broad and diverse sample, I'd like to see the different aspects which could influence handwriting.
+
+Like those captchas — on the left there was a computer-generated word and on the right, one taken out of a manuscript — so that the program could test the capability of the user to read first, than use the second input as a datapoint for an OCR program.
+
+Consider this thought experiment:
+
+500 girls and 500 boys submit pictures of their handwriting in second, fifth and twelveth grade. Afterwards, they get to see four randomly selected pages from other subjects, which they have to try and copy down, so that they can attribute each handwriting a score, based on how readable it is.
+
+But could a person with a messier handwriting be better at reading other messy handwritings? A participant which works in a field where they need to deal with handwriting probably is though — my mom's a teacher and many times I have given her pages of someone else's handwriting which I could not decipher at all, but which my mom, who has read five bibles worth of chicken scratch during her career, could read them with ease.
+
+It seems then that every person should copy more than four pages. Perhaps 8? Perhaps 16? In the end the experiment would seem hard to conduct. A neural network would induce too much ambiguous bias in the results, were it to replace the human subjects who are reading the papers.
+
+However, going back to the main subject here, if the idea that girls develop motor functions earlier than boys do, that would mean that the fact that I started writing in prepatory school, because my mom wanted me to, has in fact affected my handwriting, as that would mean that it is indeed an instance of old habits being hard to break.
+
+It seems this ask was answered ny Diri "doesn't-know-how-not-to-get-into-tangents-and-should-really-get-going-to-school-soon-cause-she's-late-though-she-had-no-other-reason-to-be-late-today" Dam.
+</en>
