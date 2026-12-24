@@ -1,34 +1,14 @@
-10X24 {{yt}}{{favs}} chap Plăcintă
+10X24 {{yt}}{{favs}} chap Pagina principală
 
 <ro>
-# Acesta este un test pentru a testa dacă merge titlul
+# Bună!!
+Acesta este site-ul meu. Este încă în lucru — deși deja funcționează, nu am mutat încă toate postările din locuri gen tumblr say YouTube aici.
 
-Acestea sunt **diferite** chestii *care* pot să ~~apară~~ inline.
-Uite încă un `test` pentru a testa inline code blocks.
-Aici este un exemplu de [hyperlink](https://example.com/)
-
-Ca să scrii **bold** trebuie să scrii \*\*așa\*\*
-Ca să scrii *italic* trebuie să scrii \*așa\*
-Ca să scrii un header, scrii
-\# așa 
-Ca să pui quote trebiue să scrii
-\> așa
-Ca să pui un [link](https://example.com) scrii \[link\]\(https://example.com\)
-Ca să pui o imagine, scrii !\[alt\]\(https://dirid.am/logo2.png\)
-
-* Acestea sunt bullet-uri
-* fain
-
-![logo](/logo2.png)
+Până una alta, puteți să vedeți postările de pe stânga (dacă ești pe telefon, trebuie să apeși pe butonul violet cu trei linii)
 </ro>
 <en>
-# This is a test to test whether or not headings work
+# Hiya!!
+This is my website. It's still a work in progress — though it is functional, I haven't got around to moving all the posts from places like tumblr or YouTube onto here.
 
-These are **different** things *that* may ~~appear~~ inline.
-Here's yet another `test` to see if inline code blocks are working.
-
-* These are bullet points
-* cool
-
-![logo](/logo2.png)
+Until then, you can look at the posts on the left (if you're on your phone, you need to press the violet button with the three lines)
 </en>
